@@ -1,0 +1,41 @@
+
+button:hover {
+    display: block;
+    background-color: #E6CC00;
+    border-radius: 15px;
+    transform: scale(1.1);
+	box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+	
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(#00A5CF, #9FFFCB, #25A18E, #7AE582); 
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+}
+
+/*adding these since they arent' supported in bootstrap 4 as far as I can tell. More or less the same thing though.'*/
+.fs-3 {
+    font-size: 1.25rem;
+}
+
+.fs-2 {
+    font-size: 1.5rem;
+}
+
+
+
+
+/* credit to https://dev.to/rolandixor/creating-glass-with-css-3-methods-styles-2kdm for the idea and implementation of the box-shadow part*/
+.glass0 {
+  box-shadow: inset 0 0 15px rgba(135, 135, 135, .1), 0 0 18px 3px rgba(0, 0, 0, .3);
+  background-color: rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(3px);
+}
+
+.glass1 {
+  box-shadow: inset 0 0 15px rgba(135, 135, 135, .1), 0 0 18px 3px rgba(0, 0, 0, .3);
+  background-color: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(3px);
+}
