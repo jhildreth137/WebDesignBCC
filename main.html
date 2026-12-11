@@ -1,0 +1,197 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+        <!-- Bootstrap CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+        <!-- my CSS file-->
+        <link rel="stylesheet" type="text/css" media="all" href="style.css" />
+
+        <title>Week 10 HW, Bootstrap Site</title>
+    </head>
+  
+    <!-- THe bootstrap examples really have everything...-->
+    <body class="d-flex flex-column min-vh-100">
+        
+        <!-- navbar at the top of the page-->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+                <a class="navbar-brand" href="#">
+                    <img src="https://1000logos.net/wp-content/uploads/2020/09/SpongeBob-SquarePants-Logo-1999.png" style="height: 100px; width: auto" alt="Spongebob Squarepants">
+                </a>
+                <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+                <li class="nav-item active">
+                    <a class="btn btn-outline-success active" href="./main.html">About <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="btn btn-outline-info" href="./friends.html">Friends</a>
+                </li>
+                <li class="nav-item">
+                    <a class="btn btn-outline-info" href="./patties.html">Krabby Patties</a>
+                </li>
+                </ul>
+                <form class="form-inline my-2 my-lg-0">
+                    <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-info my-2 my-sm-0" type="submit">Search</button>
+                </form>
+            </div>
+        </nav>
+
+        <!-- Jumbotron code copied from bootstrap examples page -->
+        <div class="jumbotron jumbotron-fluid mb-0" style=" background-color: #FEFD33; background-image: url('https://4kwallpapers.com/images/wallpapers/spongebob-3440x1440-9389.jpg'); background-size: contain; background-position: right center; background-repeat: no-repeat">
+            <div class="container">
+                <h1 class="display-4">About Spongebob</h1>
+                <p class="lead">Read all about the greatest fry cook in Bikini Bottom!</p>
+            </div>
+        </div>
+        
+        <!-- want to fade the jumbotron into the background -->
+        <div class="container-fluid my-0" style="height: 150px; background: linear-gradient(to bottom, #FEFD33, rgba(0,0,0,0))"></div>
+        
+        
+        <!-- Larger container to hold everything else (and the ads) -->
+        <div class="contiainer-fluid my-4">
+            <div class="row mx-3">
+                <!-- ad -->
+                <div class="col-2">
+                    <div class="card mx-0 my-4" style="width: 100%; height: 720px; background-color: #FEFEFE">
+                        <p style="text-align: right">click to close ad --> X </p>
+                        <h2 style="text-color: white; text-align: center"> <strong>Krabby Patties</strong></h2>
+                        <div style="height: 200px"></div>
+                        <img src="https://meenyminimo.co/_next/image?url=https%3A%2F%2Fpub-9c551d425f304041ae06ca592be8536a.r2.dev%2Fingredients%2F1763352301476_kelpfries.png&w=256&q=75" class="card-img" alt="A bag of frozen kelp fries">
+                        <div style="height: 100px"></div>
+                        <h2 style="text-color: white; text-align: center"> <strong>Now with KELP FRIES</strong></h2>
+                        
+                    </div>
+                </div>
+                
+                <div class="col-10">
+                
+                    <!-- adding cards to hold text and images-->
+                    <div class="card mb-3 my-4 glass0" style="width: 100%">
+                        <div class="row g-0 mx-0">
+                                <img src="https://m.media-amazon.com/images/I/61Y18wJ9pFL._AC_UF894,1000_QL80_.jpg" class="card-img mx-auto d-block" style="max-height: 800px; width: auto" alt="Spongebob Squarepants, a rectangular sponge in a dress shirt and pants.">
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="card mb-3 my-4 glass0" style="width: 100%">
+                        <div class="row g-0">
+                            <div class="col-md-2"></div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h4 class="card-title">Songebob Squarepants</h4>
+                                    <p class="card-text">Absorbant and yellow and porous is he! He lives in a pinapple under the sea, alongside his pet snail Gary, and all of his friends. He works at the Krusy Krab as a fry cook. He enjoys jellyfishing with Patrick, karate with Sandy, and spending time with (or annoying) Squidward. Somehow, he still doesn't know how to drive...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                            
+                    <div class="card mb-3 my-4 glass0" style="width: 100%">
+                        <div class="card-body">
+                            <h1 class="card-title" style="text-align: center"><strong>Gallery of Spongebob Squarepants<strong></h1>
+                        </div>
+                    </div>
+                            
+                    <div class="card mb-3 my-4 glass0" style="width: 100%">
+                        <div class="row g-0 my-5">
+                            <div class="col-md-4">
+                                <div class="card glass1">
+                                    <img class="card-img-top mx-auto d-block" style="height: 400px; width: auto" src="https://static.wikia.nocookie.net/nickelodeon/images/d/d1/SpongeBob_SquarePants%27_house.png/revision/latest?cb=20230823033621" alt="The pineapple under the sea">
+                                    <div class="card-body">
+                                        <h3 class="card-text" style="text-align: center">The pineapple under the sea</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card glass1">
+                                    <img class="card-img-top mx-auto d-block" style="height: 400px; width: auto" src="https://static.wikia.nocookie.net/nickelodeon/images/7/76/Gary_in_2018.png/revision/latest?cb=20181227215100" alt="Gary the snail">
+                                    <div class="card-body">
+                                        <h3 class="card-text" style="text-align: center">Gary the snail</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card glass1">
+                                    <img class="card-img-top mx-auto d-block" style="height: 400px; width: auto" src="https://maria9saif.wordpress.com/wp-content/uploads/2013/12/spongeflippping.jpg" alt="making patties at the Krab">
+                                    <div class="card-body">
+                                        <h3 class="card-text" style="text-align: center">making patties at the Krab</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row g-0 my-5">
+                            <div class="col-md-4">
+                                <div class="card glass1">
+                                    <img class="card-img-top mx-auto d-block" style="height: 400px; width: auto" src="https://i.pinimg.com/736x/57/83/cd/5783cd5bc824af6cdca5575e2e343d26.jpg" alt="jellyfishing">
+                                    <div class="card-body">
+                                        <h3 class="card-text" style="text-align: center">Jellyfishing</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card glass1">
+                                    <img class="card-img-top mx-auto d-block" style="height: 400px; width: auto" src="https://i.pinimg.com/474x/82/08/e0/8208e0d60d9393d30b7e2c5b59323b63.jpg" alt="Karate gloves">
+                                    <div class="card-body">
+                                        <h3 class="card-text" style="text-align: center">Karate gloves</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card glass1">
+                                    <img class="card-img-top mx-auto d-block" style="height: 400px; width: auto" style="width: 80%; height: auto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz_cecmy0sToJaNbGnNqRE-y1gfoFKupXoAHh6R6cw3wNquzMxQXcZeX0&s=10" alt="poor driving">
+                                    <div class="card-body">
+                                        <h3 class="card-text" style="text-align: center">poor driving</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        
+        
+
+        <!-- Optional JavaScript -->
+        <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+        <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+    </body>
+    
+    
+    <footer class="mt-auto d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top"> 
+        <div class="col-md-4 d-flex align-items-center"> 
+            <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap"> 
+                <svg class="bi" width="30" height="24" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> 
+            </a> 
+            <span class="mb-3 mb-md-0 text-body-secondary">2026 Jonathon H</span> 
+        </div> 
+        
+        <ul class="nav col-md-4 justify-content-end list-unstyled d-flex"> 
+            <li class="ms-3">
+                <a class="text-body-secondary" href="#" aria-label="Instagram">
+                    <svg class="bi" width="24" height="24" aria-hidden="true"><use xlink:href="#instagram"></use></svg>
+                </a>
+            </li> 
+            <li class="ms-3">
+                <a class="text-body-secondary" href="#" aria-label="Facebook">
+                    <svg class="bi" width="24" height="24"><use xlink:href="#facebook"></use></svg>
+                </a>
+            </li> 
+        </ul> 
+    </footer> 
+        
+    
+</html>
